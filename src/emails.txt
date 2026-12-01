@@ -1,0 +1,7 @@
+alex.ivanov@gmail.com
+olena.k@knuba.edu.ua
+max_dev@outlook.com
+invalid_email_without_at.com
+user@missingdot
+bad email@gmail.com
+support@ukr.net
